@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Rinn Website</title>
+    <link rel="stylesheet" href="styles.css"> <!-- Link ke CSS terpisah -->
+</head>
+<body>
+    <div class="container">
+        <!-- Section Profil -->
+        <div id="profile-section" class="section active">
+            <div class="profile">
+                <img src="https://i.pinimg.com/736x/cd/5c/76/cd5c769a5046411dc1a01b8a6ceccc4f.jpg" alt="Foto Profil Utama">
+                <h1>Yahoooo My Name Is Ririnn</h1>
+                <p>In Engineering Girl</p>
+                <p>Day 1 bikin website sendiri</p>
+                <p>Aku buat website ini karena gabut,yahh mau ngapain lagi jadi yauda aku bikin ini xixixi</p>
+                <p>btw itukan ada 3 kotak dibawah buat diisi dengan foto dan aku gatau mau isi foto apa jadi sengaja aku kosongin klo bisa minta saran ehehe :D</p>
+            </div>
+            <div class="photo-gallery">
+                <img src="https://via.placeholder.com/100" alt="Foto 1" onclick="alert('Kasi saran dong!')">
+                <img src="https://via.placeholder.com/100" alt="Foto 2" onclick="alert('Apa yah isi nya')">
+                <img src="https://via.placeholder.com/100" alt="Foto 3" onclick="alert('Hmm bingung')">
+            </div>
+        </div>
+
+        <!-- Section Media Sosial -->
+        <div id="social-section" class="section">
+            <div class="social-media">
+                <h3>Follow this account!!</h3>
+                <div class="social-links">
+                    <a href="https://instagram.com/yllrinnn?igsh=Yjc3bjMxazk0cnU3" target="_blank" rel="noopener noreferrer">📸 Instagram</a>
+                    <a href="https://x.com/Ryunaa_chan?t=Fa7aEx-o4kLxBMyABaKFyQ&s=08" target="_blank" rel="noopener noreferrer">🐦 Twitter</a>
+                    <a href="https://tiktok.com/@with_rinrinn?_r=1&_t=ZS-92RAijDJFwr" target="_blank" rel="noopener noreferrer">🎥 TikTok</a>
+                    <a href="https://youtube.com/@HarrisCaine" target="_blank" rel="noopener noreferrer">📺 YouTube</a>
+                </div>
+            </div>
+        </div>
+
+        <!-- Section Video Feed -->
+        <div id="video-section" class="section">
+            <div class="video-feed">
+                <div class="video-item">
+                    <video controls autoplay muted loop>
+                        <source src="anime1.mp4" type="video/mp4"> <!-- Placeholder video publik; ganti dengan URL kamu -->
+                        Browser Anda tidak mendukung video.
+                    </video>
+                    <div class="actions">
+                        <button class="like-btn" onclick="likeVideo(this)">❤️</button>
+                        <span id="like-count-1">0 Likes</span>
+                    </div>
+                    <div class="comments">
+                        <textarea placeholder="Tulis komentar..."></textarea>
+                        <button onclick="addComment(this)">Kirim</button>
+                        <div class="comment-list"></div>
+                    </div>
+                </div>
+
+                <div class="video-item">
+                    <video controls autoplay muted loop>
+                        <source src="anime2.mp4" type="video/mp4"> <!-- Placeholder; ganti -->
+                        Browser Anda tidak mendukung video.
+                    </video>
+                    <div class="actions">
+                        <button class="like-btn" onclick="likeVideo(this)">❤️</button>
+                        <span id="like-count-2">0 Likes</span>
+                    </div>
+                    <div class="comments">
+                        <textarea placeholder="Tulis komentar..."></textarea>
+                        <button onclick="addComment(this)">Kirim</button>
+                        <div class="comment-list"></div>
+                    </div>
+                </div>
+
+                <div class="video-item">
+                    <video controls autoplay muted loop>
+                        <source src="anime3.mp4" type="video/mp4"> <!-- Placeholder; ganti -->
+                        Browser Anda tidak mendukung video.
+                    </video>
+                    <div class="actions">
+                        <button class="like-btn" onclick="likeVideo(this)">❤️</button>
+                        <span id="like-count-3">0 Likes</span> <!-- Diperbaiki dari like-count-2 -->
+                    </div>
+                    <div class="comments">
+                        <textarea placeholder="Tulis komentar..."></textarea>
+                        <button onclick="addComment(this)">Kirim</button>
+                        <div class="comment-list"></div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Bottom Navigation Bar -->
+    <div class="nav-bar">
+        <div id="nav-profile" class="nav-item active" onclick="switchSection('profile')">👤 Profil</div>
+        <div id="nav-social" class="nav-item" onclick="switchSection('social')">🌐 Sosial</div>
+        <div id="nav-video" class="nav-item" onclick="switchSection('video')">🎥 Video</div>
+    </div>
+
+    <!-- Karakter Animasi -->
+    <img src="https://png.pngtree.com/png-clipart/20211024/original/pngtree-cute-happy-korean-bear-sticker-png-image_6862687.png" alt="Beruang Lucu" class="character bear">
+    <img src="https://png.pngtree.com/png-clipart/20211024/original/pngtree-cute-happy-korean-bear-sticker-png-image_6862687.png" alt="Kelinci Lucu" class="character rabbit">
+    <img src="https://png.pngtree.com/png-clipart/20211024/original/pngtree-cute-happy-korean-bear-sticker-png-image_6862687.png" alt="Kucing Lucu" class="character cat">
+    <img src="https://png.pngtree.com/png-clipart/20211024/original/pngtree-cute-happy-korean-bear-sticker-png-image_6862687.png" alt="Beruang Lucu 2" class="character bear2">
+    <img src="https://png.pngtree.com/png-clipart/20211024/original/pngtree-cute-happy-korean-bear-sticker-png-image_6862687.png" alt="Kucing Lucu 2" class="character cat2">
+    <img src="https://png.pngtree.com/png-clipart/20211024/original/pngtree-cute-happy-korean-bear-sticker-png-image_6862687.png" alt="Beruang Lucu 3" class="character bear3">
+    <img src="https://png.pngtree.com/png-clipart/20211024/original/pngtree-cute-happy-korean-bear-sticker-png-image_6862687.png" alt="Kucing Lucu 3" class="character cat3">
+    <img src="https://png.pngtree.com/png-clipart/20211024/original/pngtree-cute-happy-korean-bear-sticker-png-image_6862687.png" alt="Beruang Lucu 4" class="character bear3">
+    <img src="https://png.pngtree.com/png-clipart/20211024/original/pngtree-cute-happy-korean-bear-sticker-png-image_6862687.png" alt="Kucing Lucu 4" class="character cat3">
+    <img src="https://png.pngtree.com/png-clipart/20211024/original/pngtree-cute-happy-korean-bear-sticker-png-image_6862687.png" alt="Beruang Lucu 5" class="character bear3">
+    <img src="https://png.pngtree.com/png-clipart/20211024/original/pngtree-cute-happy-korean-bear-sticker-png-image_6862687.png" alt="Kucing Lucu 5" class="character cat3">
+
+    <script src="script.js"></script> <!-- Link ke JS terpisah -->
+</body>
+</html>
